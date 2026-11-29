@@ -26,362 +26,125 @@ N -400 -680 -400 -360 {
 lab=vdd}
 N -400 -320 -360 -320 {
 lab=GND}
-N -400 -320 -400 -190 {
+N -440 -320 -440 -190 {
 lab=GND}
 N -520 -340 -360 -340 {
 lab=ctrl}
 N -520 -340 -520 -300 {
 lab=ctrl}
-N 360 -420 380 -420 {
+N -60 -360 70 -360 {
+lab=outi_p}
+N -60 -340 70 -340 {
+lab=outi_m}
+N -440 -320 -400 -320 {
+lab=GND}
+N -380 -300 -360 -300 {
 lab=#net1}
-N 360 -300 380 -300 {
+N -380 -300 -380 -240 {
 lab=#net1}
-N 420 -270 420 -250 {
-lab=GND}
-N 420 -390 420 -330 {
-lab=#net2}
-N 420 -470 420 -450 {
-lab=vdd}
-N 420 -420 430 -420 {
-lab=vdd}
-N 430 -460 430 -420 {
-lab=vdd}
-N 420 -460 430 -460 {
-lab=vdd}
-N 420 -300 430 -300 {
-lab=GND}
-N 430 -300 430 -260 {
-lab=GND}
-N 420 -260 430 -260 {
-lab=GND}
-N 420 -250 420 -230 {
-lab=GND}
-N 420 -490 420 -470 {
-lab=vdd}
-N 420 -360 550 -360 {
-lab=#net2}
-N 340 -130 360 -130 {
-lab=#net3}
-N 340 -10 360 -10 {
-lab=#net3}
-N 400 20 400 40 {
-lab=GND}
-N 400 -100 400 -40 {
-lab=#net4}
-N 400 -180 400 -160 {
-lab=vdd}
-N 400 -130 410 -130 {
-lab=vdd}
-N 410 -170 410 -130 {
-lab=vdd}
-N 400 -170 410 -170 {
-lab=vdd}
-N 400 -10 410 -10 {
-lab=GND}
-N 410 -10 410 30 {
-lab=GND}
-N 400 30 410 30 {
-lab=GND}
-N 400 40 400 60 {
-lab=GND}
-N 400 -200 400 -180 {
-lab=vdd}
-N 160 -70 220 -70 {
-lab=#net5}
-N 370 -70 400 -70 {
-lab=#net4}
-N 280 -70 310 -70 {
-lab=#net3}
-N 290 -130 290 -70 {
-lab=#net3}
-N 290 -130 340 -130 {
-lab=#net3}
-N 290 -70 290 -10 {
-lab=#net3}
-N 290 -10 340 -10 {
-lab=#net3}
-N 100 -360 260 -360 {
-lab=#net6}
-N 400 -360 420 -360 {
-lab=#net2}
-N 320 -360 340 -360 {
-lab=#net1}
-N 330 -420 330 -360 {
-lab=#net1}
-N 330 -420 360 -420 {
-lab=#net1}
-N 330 -360 330 -300 {
-lab=#net1}
-N 330 -300 360 -300 {
-lab=#net1}
-N 570 -420 590 -420 {
-lab=#net2}
-N 570 -300 590 -300 {
-lab=#net2}
-N 630 -270 630 -250 {
-lab=GND}
-N 630 -390 630 -330 {
-lab=outp}
-N 630 -470 630 -450 {
-lab=vdd}
-N 630 -420 640 -420 {
-lab=vdd}
-N 640 -460 640 -420 {
-lab=vdd}
-N 630 -460 640 -460 {
-lab=vdd}
-N 630 -300 640 -300 {
-lab=GND}
-N 640 -300 640 -260 {
-lab=GND}
-N 630 -260 640 -260 {
-lab=GND}
-N 630 -250 630 -230 {
-lab=GND}
-N 630 -490 630 -470 {
-lab=vdd}
-N 630 -360 760 -360 {
-lab=outp}
-N 550 -420 550 -360 {
-lab=#net2}
-N 550 -420 570 -420 {
-lab=#net2}
-N 550 -360 550 -300 {
-lab=#net2}
-N 550 -300 570 -300 {
-lab=#net2}
-N 540 -130 560 -130 {
-lab=#net4}
-N 540 -10 560 -10 {
-lab=#net4}
-N 600 20 600 40 {
-lab=GND}
-N 600 -100 600 -40 {
-lab=outm}
-N 600 -180 600 -160 {
-lab=vdd}
-N 600 -130 610 -130 {
-lab=vdd}
-N 610 -170 610 -130 {
-lab=vdd}
-N 600 -170 610 -170 {
-lab=vdd}
-N 600 -10 610 -10 {
-lab=GND}
-N 610 -10 610 30 {
-lab=GND}
-N 600 30 610 30 {
-lab=GND}
-N 600 40 600 60 {
-lab=GND}
-N 600 -200 600 -180 {
-lab=vdd}
-N 600 -70 730 -70 {
-lab=outm}
-N 520 -130 520 -70 {
-lab=#net4}
-N 520 -130 540 -130 {
-lab=#net4}
-N 520 -70 520 -10 {
-lab=#net4}
-N 520 -10 540 -10 {
-lab=#net4}
-N 400 -70 520 -70 {
-lab=#net4}
-N -60 -360 100 -360 {
-lab=#net6}
-N -60 -340 100 -340 {
-lab=#net5}
-N 100 -340 100 -70 {
-lab=#net5}
-N 100 -70 160 -70 {
-lab=#net5}
+N -60 -320 20 -320 {
+lab=outq_p}
+N -60 -300 20 -300 {
+lab=outq_m}
+N -180 140 -180 240 {
+lab=vddbuf}
+N -180 -160 -180 140 {
+lab=vddbuf}
+N 280 -370 320 -370 {
+lab=clk0}
+N 280 -250 320 -250 {
+lab=clk90}
+N 280 -120 320 -120 {
+lab=clk180}
+N 280 0 320 0 {
+lab=clk270}
 C {vsource.sym} -620 -250 0 0 {name=V1 value=3.3 savecurrent=false}
 C {gnd.sym} -620 -220 0 0 {name=l2 lab=GND}
-C {code.sym} 130 -610 0 0 {name=s1 only_toplevel=false value="
+C {code.sym} 90 -650 0 0 {name=s1 only_toplevel=false value="
 .include /usr/local/share/pdk/gf180mcuD/libs.tech/ngspice/design.ngspice
-.lib /usr/local/share/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice ff
-.option temp=-20
+.lib /usr/local/share/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice typical
+.lib /usr/local/share/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice cap_mim
+.lib /usr/local/share/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice mimcap_typical
+.lib /usr/local/share/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice moscap_typical
+.lib /usr/local/share/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice res_typical
+.option temp=25
 
 .tran 50p 200n 
 
 .control
 save all
 
-let vc = 0.3
+let vc = 1.35
 set vctrl_step = 0.15
-set vctrl_numsteps = 22
+set vctrl_numsteps = 1
 let loopindex = 0
 let freq_list = vector($vctrl_numsteps)
 let vctrl_list = vector($vctrl_numsteps)
+let idd_list = vector($vctrl_numsteps)
 
 dowhile loopindex < $vctrl_numsteps
   alter V2 = $&vc
   echo $&loopindex
   echo $&vc
   tran 20p 140n
-  meas tran tstart when outp=1.65 TD=100n RISE=1
-  meas tran tend when outp=1.65 TD=100n RISE=2
+  let avg_idd = -1*avg(i(V1))
+  meas tran tstart when vout_cmos=1.65 TD=100n RISE=1
+  meas tran tend when vout_cmos=1.65 TD=100n RISE=2
+  meas tran icc find avg_idd AT=130n
   let freq = 1 / ($&tend - $&tstart)
   echo $&freq
   let freq_list[$&loopindex] = freq
   let vctrl_list[$&loopindex] = vc
+  let idd_list[$&loopindex] = icc
   let vc = vc + $vctrl_step
   let loopindex = loopindex + 1
 end
 
 plot freq_list vs vctrl_list
-plot v(outp) v(ctrl)
-plot i(V1)
+plot idd_list vs vctrl_list
+plot outi_p outi_m outq_p outq_m
+plot clk0 clk90 clk180 clk270
+plot i(V1) avg(i(V1)) avg(i(V3))
 .endc
 "}
 C {ring_osc.sym} -210 -340 0 0 {name=x1}
-C {gnd.sym} -400 -190 0 0 {name=l1 lab=GND}
+C {gnd.sym} -440 -190 0 0 {name=l1 lab=GND}
 C {vsource.sym} -520 -270 0 0 {name=V2 value=0.8 savecurrent=false}
 C {gnd.sym} -520 -240 0 0 {name=l3 lab=GND}
-C {lab_wire.sym} 750 -360 0 0 {name=p1 sig_type=std_logic lab=outp}
-C {lab_wire.sym} 720 -70 0 0 {name=p2 sig_type=std_logic lab=outm}
+C {lab_wire.sym} 60 -360 0 0 {name=p1 sig_type=std_logic lab=outi_p}
+C {lab_wire.sym} 60 -340 0 0 {name=p2 sig_type=std_logic lab=outi_m}
 C {lab_wire.sym} -450 -340 0 0 {name=p3 sig_type=std_logic lab=ctrl}
-C {symbols/pfet_03v3.sym} 400 -420 0 0 {name=M3
-L=0.28u
-W=8u
-nf=1
-m=1
-ad="'int((nf+1)/2) * W/nf * 0.18u'"
-pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
-as="'int((nf+2)/2) * W/nf * 0.18u'"
-ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
-nrd="'0.18u / W'" nrs="'0.18u / W'"
-sa=0 sb=0 sd=0
-model=pfet_03v3
-spiceprefix=X
-}
-C {symbols/nfet_03v3.sym} 400 -300 0 0 {name=M4
-L=0.28u
-W=4u
-nf=1
-m=1
-ad="'int((nf+1)/2) * W/nf * 0.18u'"
-pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
-as="'int((nf+2)/2) * W/nf * 0.18u'"
-ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
-nrd="'0.18u / W'" nrs="'0.18u / W'"
-sa=0 sb=0 sd=0
-model=nfet_03v3
-spiceprefix=X
-}
-C {gnd.sym} 420 -230 0 0 {name=l10 lab=GND}
-C {lab_pin.sym} 420 -490 0 0 {name=p14 sig_type=std_logic lab=vdd}
-C {res.sym} 370 -360 1 0 {name=R2
-value=10K
-footprint=1206
-device=resistor
-m=1}
-C {capa.sym} 290 -360 1 0 {name=C3
-m=1
-value="10p"
-footprint=1206
-device="ceramic capacitor"}
-C {symbols/pfet_03v3.sym} 380 -130 0 0 {name=M5
-L=0.28u
-W=8u
-nf=1
-m=1
-ad="'int((nf+1)/2) * W/nf * 0.18u'"
-pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
-as="'int((nf+2)/2) * W/nf * 0.18u'"
-ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
-nrd="'0.18u / W'" nrs="'0.18u / W'"
-sa=0 sb=0 sd=0
-model=pfet_03v3
-spiceprefix=X
-}
-C {symbols/nfet_03v3.sym} 380 -10 0 0 {name=M6
-L=0.28u
-W=4u
-nf=1
-m=1
-ad="'int((nf+1)/2) * W/nf * 0.18u'"
-pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
-as="'int((nf+2)/2) * W/nf * 0.18u'"
-ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
-nrd="'0.18u / W'" nrs="'0.18u / W'"
-sa=0 sb=0 sd=0
-model=nfet_03v3
-spiceprefix=X
-}
-C {gnd.sym} 400 60 0 0 {name=l11 lab=GND}
-C {lab_pin.sym} 400 -200 0 0 {name=p16 sig_type=std_logic lab=vdd}
-C {res.sym} 340 -70 1 0 {name=R3
-value=10K
-footprint=1206
-device=resistor
-m=1}
-C {capa.sym} 250 -70 1 0 {name=C4
-m=1
-value="10p"
-footprint=1206
-device="ceramic capacitor"}
-C {noconn.sym} 760 -360 0 1 {name=l12}
-C {symbols/pfet_03v3.sym} 610 -420 0 0 {name=M7
-L=0.28u
-W=32u
-nf=1
-m=1
-ad="'int((nf+1)/2) * W/nf * 0.18u'"
-pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
-as="'int((nf+2)/2) * W/nf * 0.18u'"
-ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
-nrd="'0.18u / W'" nrs="'0.18u / W'"
-sa=0 sb=0 sd=0
-model=pfet_03v3
-spiceprefix=X
-}
-C {symbols/nfet_03v3.sym} 610 -300 0 0 {name=M8
-L=0.28u
-W=16u
-nf=1
-m=1
-ad="'int((nf+1)/2) * W/nf * 0.18u'"
-pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
-as="'int((nf+2)/2) * W/nf * 0.18u'"
-ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
-nrd="'0.18u / W'" nrs="'0.18u / W'"
-sa=0 sb=0 sd=0
-model=nfet_03v3
-spiceprefix=X
-}
-C {gnd.sym} 630 -230 0 0 {name=l13 lab=GND}
-C {lab_pin.sym} 630 -490 0 0 {name=p18 sig_type=std_logic lab=vdd}
-C {symbols/pfet_03v3.sym} 580 -130 0 0 {name=M9
-L=0.28u
-W=32u
-nf=1
-m=1
-ad="'int((nf+1)/2) * W/nf * 0.18u'"
-pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
-as="'int((nf+2)/2) * W/nf * 0.18u'"
-ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
-nrd="'0.18u / W'" nrs="'0.18u / W'"
-sa=0 sb=0 sd=0
-model=pfet_03v3
-spiceprefix=X
-}
-C {symbols/nfet_03v3.sym} 580 -10 0 0 {name=M10
-L=0.28u
-W=16u
-nf=1
-m=1
-ad="'int((nf+1)/2) * W/nf * 0.18u'"
-pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
-as="'int((nf+2)/2) * W/nf * 0.18u'"
-ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
-nrd="'0.18u / W'" nrs="'0.18u / W'"
-sa=0 sb=0 sd=0
-model=nfet_03v3
-spiceprefix=X
-}
-C {gnd.sym} 600 60 0 0 {name=l14 lab=GND}
-C {lab_pin.sym} 600 -200 0 0 {name=p19 sig_type=std_logic lab=vdd}
+C {noconn.sym} 70 -360 0 1 {name=l12}
 C {lab_pin.sym} -620 -660 0 0 {name=p4 sig_type=std_logic lab=vdd}
-C {noconn.sym} 730 -70 0 1 {name=l6}
+C {noconn.sym} 70 -340 0 1 {name=l6}
+C {isource.sym} -380 -210 0 0 {name=I0 value=20u}
+C {gnd.sym} -380 -180 0 0 {name=l7 lab=GND}
+C {lab_pin.sym} 320 -370 2 0 {name=p12 sig_type=std_logic lab=clk0}
+C {lab_wire.sym} 10 -320 0 0 {name=p13 sig_type=std_logic lab=outq_p}
+C {lab_wire.sym} 10 -300 0 0 {name=p14 sig_type=std_logic lab=outq_m}
+C {vsource.sym} -180 270 0 0 {name=V3 value=3.3 savecurrent=false}
+C {gnd.sym} -180 300 0 0 {name=l8 lab=GND}
+C {lab_pin.sym} -180 -140 0 0 {name=p15 sig_type=std_logic lab=vddbuf}
+C {cml2cmos.sym} 180 -330 0 0 {name=x2}
+C {cml2cmos.sym} 180 -210 0 0 {name=x3}
+C {lab_pin.sym} 220 -410 0 0 {name=p5 sig_type=std_logic lab=vddbuf}
+C {lab_pin.sym} 220 -290 0 0 {name=p6 sig_type=std_logic lab=vddbuf}
+C {gnd.sym} 220 -330 0 0 {name=l4 lab=GND}
+C {gnd.sym} 220 -210 0 0 {name=l5 lab=GND}
+C {lab_pin.sym} 180 -380 0 0 {name=p7 sig_type=std_logic lab=outi_p}
+C {lab_pin.sym} 180 -360 0 0 {name=p9 sig_type=std_logic lab=outi_m}
+C {lab_pin.sym} 180 -260 0 0 {name=p10 sig_type=std_logic lab=outq_p}
+C {lab_pin.sym} 180 -240 0 0 {name=p11 sig_type=std_logic lab=outq_m}
+C {cml2cmos.sym} 180 -80 0 0 {name=x4}
+C {cml2cmos.sym} 180 40 0 0 {name=x5}
+C {lab_pin.sym} 220 -160 0 0 {name=p16 sig_type=std_logic lab=vddbuf}
+C {lab_pin.sym} 220 -40 0 0 {name=p17 sig_type=std_logic lab=vddbuf}
+C {gnd.sym} 220 -80 0 0 {name=l9 lab=GND}
+C {gnd.sym} 220 40 0 0 {name=l10 lab=GND}
+C {lab_pin.sym} 180 -110 0 0 {name=p18 sig_type=std_logic lab=outi_p}
+C {lab_pin.sym} 180 -130 0 0 {name=p19 sig_type=std_logic lab=outi_m}
+C {lab_pin.sym} 180 10 0 0 {name=p20 sig_type=std_logic lab=outq_p}
+C {lab_pin.sym} 180 -10 0 0 {name=p21 sig_type=std_logic lab=outq_m}
+C {lab_pin.sym} 320 -250 2 0 {name=p22 sig_type=std_logic lab=clk90}
+C {lab_pin.sym} 320 -120 2 0 {name=p23 sig_type=std_logic lab=clk180}
+C {lab_pin.sym} 320 0 2 0 {name=p24 sig_type=std_logic lab=clk270}

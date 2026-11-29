@@ -73,7 +73,7 @@ N 820 -420 820 -360 {
 lab=out}
 N 640 -330 780 -330 {
 lab=vbiasn}
-N 820 -390 960 -390 {
+N 820 -410 960 -410 {
 lab=out}
 N 600 -300 600 -60 {
 lab=#net6}
@@ -319,6 +319,220 @@ N 820 -450 880 -450 {
 lab=vdd}
 N 820 -330 880 -330 {
 lab=vss}
+N -820 -100 -820 -60 {
+lab=vss}
+N -820 -100 -760 -100 {
+lab=vss}
+N -760 -100 -760 -30 {
+lab=vss}
+N -780 -30 -760 -30 {
+lab=vss}
+N -830 -30 -820 -30 {
+lab=vss}
+N -830 -30 -830 30 {
+lab=vss}
+N -830 30 -820 30 {
+lab=vss}
+N -680 60 -600 60 {
+lab=vss}
+N -820 0 -820 60 {
+lab=vss}
+N -760 -30 -760 60 {
+lab=vss}
+N -860 60 -680 60 {
+lab=vss}
+N -680 -100 -680 -60 {
+lab=ibias}
+N -680 -100 -620 -100 {
+lab=ibias}
+N -640 -30 -620 -30 {
+lab=vss}
+N -690 -30 -680 -30 {
+lab=vss}
+N -690 -30 -690 30 {
+lab=vss}
+N -690 30 -680 30 {
+lab=vss}
+N -680 0 -680 60 {
+lab=vss}
+N -620 -30 -620 60 {
+lab=vss}
+N -620 -100 -510 -100 {
+lab=ibias}
+N -180 -30 -160 -30 {
+lab=vss}
+N -120 -30 -110 -30 {
+lab=vss}
+N -110 -30 -110 30 {
+lab=vss}
+N -120 30 -110 30 {
+lab=vss}
+N -120 0 -120 60 {
+lab=vss}
+N -180 -30 -180 60 {
+lab=vss}
+N -120 -80 -120 -60 {
+lab=#net2}
+N -380 -80 -120 -80 {
+lab=#net2}
+N 100 20 100 60 {
+lab=vss}
+N 90 -10 100 -10 {
+lab=vss}
+N 90 -10 90 40 {
+lab=vss}
+N 90 40 100 40 {
+lab=vss}
+N 140 -10 160 -10 {
+lab=vss}
+N 160 -10 160 60 {
+lab=vss}
+N 100 -80 100 -40 {
+lab=#net8}
+N 100 -80 240 -80 {
+lab=#net8}
+N 940 -110 960 -110 {
+lab=vss}
+N 940 -110 940 -40 {
+lab=vss}
+N 940 -40 1000 -40 {
+lab=vss}
+N 1000 -80 1000 -40 {
+lab=vss}
+N 1000 -110 1010 -110 {
+lab=vss}
+N 1010 -110 1010 -60 {
+lab=vss}
+N 1000 -60 1010 -60 {
+lab=vss}
+N 1000 -40 1000 60 {
+lab=vss}
+N 820 60 1000 60 {
+lab=vss}
+N 1000 -370 1000 -140 {
+lab=out}
+N 820 -370 1000 -370 {
+lab=out}
+N 1080 -110 1100 -110 {
+lab=vss}
+N 1080 -110 1080 -40 {
+lab=vss}
+N 1080 -40 1140 -40 {
+lab=vss}
+N 1140 -80 1140 -40 {
+lab=vss}
+N 1140 -110 1150 -110 {
+lab=vss}
+N 1150 -110 1150 -60 {
+lab=vss}
+N 1140 -60 1150 -60 {
+lab=vss}
+N 1140 -40 1140 60 {
+lab=vss}
+N 1000 60 1140 60 {
+lab=vss}
+N 1140 -380 1140 -140 {
+lab=#net5}
+N 600 -380 1140 -380 {
+lab=#net5}
+N -740 -800 -530 -800 {
+lab=vdd}
+N -730 -700 -720 -700 {
+lab=vdd}
+N -730 -750 -730 -700 {
+lab=vdd}
+N -730 -750 -720 -750 {
+lab=vdd}
+N -720 -800 -720 -730 {
+lab=vdd}
+N -680 -700 -660 -700 {
+lab=vdd}
+N -660 -760 -660 -700 {
+lab=vdd}
+N -720 -760 -660 -760 {
+lab=vdd}
+N -720 -670 -720 -660 {
+lab=vdd}
+N -720 -660 -660 -660 {
+lab=vdd}
+N -660 -700 -660 -660 {
+lab=vdd}
+N -590 -700 -580 -700 {
+lab=vdd}
+N -590 -750 -590 -700 {
+lab=vdd}
+N -590 -750 -580 -750 {
+lab=vdd}
+N -580 -800 -580 -730 {
+lab=vdd}
+N -540 -700 -520 -700 {
+lab=vdd}
+N -520 -760 -520 -700 {
+lab=vdd}
+N -580 -760 -520 -760 {
+lab=vdd}
+N -580 -670 -580 -660 {
+lab=#net2}
+N -580 -660 -520 -660 {
+lab=#net2}
+N -520 -660 -380 -660 {
+lab=#net2}
+N 360 -800 360 -760 {
+lab=vdd}
+N 300 -730 320 -730 {
+lab=vdd}
+N 300 -780 300 -730 {
+lab=vdd}
+N 300 -780 360 -780 {
+lab=vdd}
+N 360 -730 370 -730 {
+lab=vdd}
+N 370 -770 370 -730 {
+lab=vdd}
+N 360 -770 370 -770 {
+lab=vdd}
+N 360 -700 360 -640 {
+lab=#net1}
+N 300 -640 360 -640 {
+lab=#net1}
+N 980 -800 980 -740 {
+lab=vdd}
+N 980 -710 990 -710 {
+lab=vdd}
+N 990 -760 990 -710 {
+lab=vdd}
+N 980 -760 990 -760 {
+lab=vdd}
+N 920 -710 940 -710 {
+lab=vdd}
+N 920 -770 920 -710 {
+lab=vdd}
+N 920 -770 980 -770 {
+lab=vdd}
+N 820 -800 980 -800 {
+lab=vdd}
+N 980 -680 980 -600 {
+lab=#net5}
+N 680 -600 980 -600 {
+lab=#net5}
+N 1140 -800 1140 -740 {
+lab=vdd}
+N 1140 -710 1150 -710 {
+lab=vdd}
+N 1150 -760 1150 -710 {
+lab=vdd}
+N 1140 -760 1150 -760 {
+lab=vdd}
+N 1080 -710 1100 -710 {
+lab=vdd}
+N 1080 -770 1080 -710 {
+lab=vdd}
+N 1080 -770 1140 -770 {
+lab=vdd}
+N 980 -800 1140 -800 {
+lab=vdd}
+N 1140 -680 1140 -600 {
+lab=out}
 C {symbols/nfet_03v3.sym} 220 -130 0 0 {name=M1
 L=0.28u
 W=16u
@@ -613,8 +827,8 @@ sa=0 sb=0 sd=0
 model=nfet_03v3
 spiceprefix=X
 }
-C {ipin.sym} -600 60 0 0 {name=p1 lab=vss}
-C {ipin.sym} -530 -800 0 0 {name=p2 lab=vdd}
+C {ipin.sym} -860 60 0 0 {name=p1 lab=vss}
+C {ipin.sym} -740 -800 0 0 {name=p2 lab=vdd}
 C {ipin.sym} -510 -220 1 0 {name=p3 lab=ibias}
 C {lab_pin.sym} -300 -310 1 0 {name=p4 sig_type=std_logic lab=vdd}
 C {lab_pin.sym} -240 -420 3 0 {name=p5 sig_type=std_logic lab=vss}
@@ -632,4 +846,159 @@ C {lab_pin.sym} 540 -330 0 0 {name=p16 sig_type=std_logic lab=vss}
 C {lab_pin.sym} 540 -450 2 1 {name=p17 sig_type=std_logic lab=vdd}
 C {lab_wire.sym} 740 -330 0 0 {name=p18 sig_type=std_logic lab=vbiasn}
 C {lab_wire.sym} 740 -450 0 0 {name=p19 sig_type=std_logic lab=vbiasp}
-C {opin.sym} 960 -390 0 0 {name=p20 lab=out}
+C {opin.sym} 960 -410 0 0 {name=p20 lab=out}
+C {symbols/nfet_03v3.sym} -800 -30 0 1 {name=M22
+L=0.5u
+W=2u
+nf=1
+m=4
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=nfet_03v3
+spiceprefix=X
+}
+C {symbols/nfet_03v3.sym} -660 -30 0 1 {name=M23
+L=0.5u
+W=2u
+nf=1
+m=1
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=nfet_03v3
+spiceprefix=X
+}
+C {symbols/nfet_03v3.sym} -140 -30 0 0 {name=M24
+L=0.5u
+W=2u
+nf=1
+m=1
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=nfet_03v3
+spiceprefix=X
+}
+C {symbols/nfet_03v3.sym} 120 -10 0 1 {name=M25
+L=0.28u
+W=2u
+nf=1
+m=2
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=nfet_03v3
+spiceprefix=X
+}
+C {symbols/nfet_03v3.sym} 980 -110 0 0 {name=M26
+L=0.5u
+W=2u
+nf=1
+m=2
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=nfet_03v3
+spiceprefix=X
+}
+C {symbols/nfet_03v3.sym} 1120 -110 0 0 {name=M27
+L=0.5u
+W=2u
+nf=1
+m=2
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=nfet_03v3
+spiceprefix=X
+}
+C {symbols/pfet_03v3.sym} -700 -700 0 1 {name=M28
+L=0.5u
+W=4u
+nf=1
+m=4
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=pfet_03v3
+spiceprefix=X
+}
+C {symbols/pfet_03v3.sym} -560 -700 0 1 {name=M29
+L=0.5u
+W=4u
+nf=1
+m=1
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=pfet_03v3
+spiceprefix=X
+}
+C {symbols/pfet_03v3.sym} 340 -730 0 0 {name=M30
+L=0.28u
+W=4u
+nf=1
+m=2
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=pfet_03v3
+spiceprefix=X
+}
+C {symbols/pfet_03v3.sym} 960 -710 0 0 {name=M31
+L=0.5u
+W=4u
+nf=1
+m=2
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=pfet_03v3
+spiceprefix=X
+}
+C {symbols/pfet_03v3.sym} 1120 -710 0 0 {name=M32
+L=0.5u
+W=4u
+nf=1
+m=2
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=pfet_03v3
+spiceprefix=X
+}
+C {lab_pin.sym} 1140 -600 2 0 {name=p21 sig_type=std_logic lab=out}

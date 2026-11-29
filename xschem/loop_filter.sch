@@ -6,7 +6,7 @@ V {}
 S {}
 E {}
 T {32 kOhm} 200 -300 0 0 0.2 0.2 {}
-T {58 pF} 200 -180 0 0 0.2 0.2 {}
+T {57 pF} 200 -180 0 0 0.2 0.2 {}
 T {4.5 pF} 300 -240 0 0 0.2 0.2 {}
 T {1 kOhm} 430 -350 0 0 0.2 0.2 {}
 T {4 pF} 520 -240 0 0 0.2 0.2 {}
@@ -61,10 +61,10 @@ W=15.6u
 L=15.6u
 model=cap_mim_2f0fF
 spiceprefix=X
-m=116}
+m=114}
 C {gf180mcu_fd_pr/ppolyf_u_1k.sym} 180 -270 0 1 {name=R2
 W=1u
-L=31u
+L=32u
 model=ppolyf_u_1k
 spiceprefix=X
 m=1}
@@ -75,8 +75,8 @@ model=cap_mim_2f0fF
 spiceprefix=X
 m=9}
 C {gf180mcu_fd_pr/ppolyf_u_1k.sym} 490 -360 3 0 {name=R1
-W=500n
-L=1.8u
+W=1u
+L=4u
 model=ppolyf_u_1k
 spiceprefix=X
 m=4}

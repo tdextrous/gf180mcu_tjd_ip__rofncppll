@@ -269,6 +269,10 @@ C {lab_pin.sym} 2300 -510 3 0 {name=p16 sig_type=std_logic lab=vctrl}
 C {code.sym} 1750 -810 0 0 {name=s1 only_toplevel=false value="
 .include /usr/local/share/pdk/gf180mcuD/libs.tech/ngspice/design.ngspice
 .lib /usr/local/share/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice typical
+.lib /usr/local/share/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice cap_mim
+.lib /usr/local/share/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice mimcap_typical
+.lib /usr/local/share/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice moscap_typical
+.lib /usr/local/share/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice res_typical
 .option temp=25
 .control
 save all
@@ -384,3 +388,6 @@ C {gnd.sym} 890 120 0 0 {name=l19 lab=GND}
 C {gnd.sym} 670 330 0 0 {name=l11 lab=GND}
 C {gnd.sym} 720 -290 0 0 {name=l12 lab=GND}
 C {gnd.sym} 1740 -290 0 0 {name=l1 lab=GND}
+C {lab_pin.sym} 390 -480 3 0 {name=p22 sig_type=std_logic lab=3*GND,vdd}
+C {lab_pin.sym} 1410 -480 3 0 {name=p14 sig_type=std_logic lab=3*GND,vdd}
+C {lab_pin.sym} 340 140 3 0 {name=p26 sig_type=std_logic lab=3*GND,vdd}

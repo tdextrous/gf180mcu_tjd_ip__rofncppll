@@ -295,8 +295,6 @@ N 210 200 210 260 {
 lab=#net8}
 N 210 260 230 260 {
 lab=#net8}
-N 170 200 210 200 {
-lab=#net8}
 N 290 200 350 200 {
 lab=#net9}
 N 410 140 430 140 {
@@ -887,8 +885,6 @@ N 150 200 210 200 {
 lab=#net8}
 N 1240 190 1260 190 {
 lab=#net11}
-N 1460 200 1480 200 {
-lab=#net11}
 N 1260 190 1480 190 {
 lab=#net11}
 N 900 -580 1140 -580 {
@@ -987,7 +983,7 @@ C {ipin.sym} 60 -890 0 0 {name=p27 lab=vdd}
 C {ipin.sym} 60 -860 0 0 {name=p28 lab=vss}
 C {symbols/nfet_03v3.sym} 1180 -530 0 0 {name=M9
 L=0.28u
-W=8u
+W=4u
 nf=1
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
@@ -1001,7 +997,7 @@ spiceprefix=X
 }
 C {symbols/pfet_03v3.sym} 1180 -630 0 0 {name=M10
 L=0.28u
-W=16u
+W=8u
 nf=1
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
@@ -1019,7 +1015,7 @@ C {lab_pin.sym} 1370 -780 0 0 {name=p22 sig_type=std_logic lab=dnb_int}
 C {lab_pin.sym} 1370 -600 0 0 {name=p20 sig_type=std_logic lab=dn_int}
 C {symbols/pfet_03v3.sym} 270 140 0 0 {name=M11
 L=0.28u
-W=12u
+W=8u
 nf=1
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
@@ -1033,7 +1029,7 @@ spiceprefix=X
 }
 C {symbols/nfet_03v3.sym} 270 260 0 0 {name=M12
 L=0.28u
-W=6u
+W=4u
 nf=1
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
@@ -1049,7 +1045,7 @@ C {lab_pin.sym} 290 70 0 0 {name=p29 sig_type=std_logic lab=vdd}
 C {lab_pin.sym} 290 330 0 0 {name=p30 sig_type=std_logic lab=vss}
 C {symbols/pfet_03v3.sym} 450 140 0 0 {name=M13
 L=0.28u
-W=12u
+W=8u
 nf=1
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
@@ -1063,7 +1059,7 @@ spiceprefix=X
 }
 C {symbols/nfet_03v3.sym} 450 260 0 0 {name=M14
 L=0.28u
-W=6u
+W=4u
 nf=1
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
@@ -1082,7 +1078,7 @@ C {opin.sym} 990 540 0 0 {name=p34 lab=up}
 C {opin.sym} 950 200 0 0 {name=p40 lab=upb}
 C {symbols/pfet_03v3.sym} 1220 130 0 0 {name=M19
 L=0.28u
-W=8u
+W=4u
 nf=1
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
@@ -1096,7 +1092,7 @@ spiceprefix=X
 }
 C {symbols/nfet_03v3.sym} 1220 250 0 0 {name=M20
 L=0.28u
-W=4u
+W=2u
 nf=1
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
@@ -1112,7 +1108,7 @@ C {lab_pin.sym} 1240 60 0 0 {name=p41 sig_type=std_logic lab=vdd}
 C {lab_pin.sym} 1240 320 0 0 {name=p42 sig_type=std_logic lab=vss}
 C {symbols/pfet_03v3.sym} 1540 130 0 0 {name=M21
 L=0.28u
-W=12u
+W=8u
 nf=1
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
@@ -1126,7 +1122,7 @@ spiceprefix=X
 }
 C {symbols/nfet_03v3.sym} 1540 250 0 0 {name=M22
 L=0.28u
-W=6u
+W=4u
 nf=1
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
@@ -1175,7 +1171,7 @@ C {lab_pin.sym} 680 70 0 0 {name=p48 sig_type=std_logic lab=vdd}
 C {lab_pin.sym} 680 330 0 0 {name=p49 sig_type=std_logic lab=vss}
 C {symbols/nfet_03v3.sym} 470 460 1 0 {name=M27
 L=0.28u
-W=6u
+W=4u
 nf=1
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
@@ -1190,7 +1186,7 @@ spiceprefix=X
 C {lab_pin.sym} 470 520 3 0 {name=p50 sig_type=std_logic lab=vss}
 C {symbols/pfet_03v3.sym} 530 620 3 0 {name=M28
 L=0.28u
-W=12u
+W=8u
 nf=1
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
@@ -1237,7 +1233,7 @@ C {lab_pin.sym} 720 410 0 0 {name=p55 sig_type=std_logic lab=vdd}
 C {lab_pin.sym} 720 670 0 0 {name=p56 sig_type=std_logic lab=vss}
 C {symbols/pfet_03v3.sym} 1720 130 0 0 {name=M15
 L=0.28u
-W=12u
+W=8u
 nf=1
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
@@ -1251,7 +1247,7 @@ spiceprefix=X
 }
 C {symbols/nfet_03v3.sym} 1720 250 0 0 {name=M16
 L=0.28u
-W=6u
+W=4u
 nf=1
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
@@ -1297,7 +1293,7 @@ C {lab_pin.sym} 1950 60 0 0 {name=p39 sig_type=std_logic lab=vdd}
 C {lab_pin.sym} 1950 320 0 0 {name=p47 sig_type=std_logic lab=vss}
 C {symbols/nfet_03v3.sym} 1740 450 1 0 {name=M23
 L=0.28u
-W=6u
+W=4u
 nf=1
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
@@ -1312,7 +1308,7 @@ spiceprefix=X
 C {lab_pin.sym} 1740 510 3 0 {name=p57 sig_type=std_logic lab=vss}
 C {symbols/pfet_03v3.sym} 1800 610 3 0 {name=M24
 L=0.28u
-W=12u
+W=8u
 nf=1
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
@@ -1479,7 +1475,7 @@ C {lab_pin.sym} 930 410 0 0 {name=p67 sig_type=std_logic lab=vdd}
 C {lab_pin.sym} 930 670 0 0 {name=p68 sig_type=std_logic lab=vss}
 C {symbols/pfet_03v3.sym} 130 140 0 0 {name=M41
 L=0.28u
-W=8u
+W=4u
 nf=1
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
@@ -1493,7 +1489,7 @@ spiceprefix=X
 }
 C {symbols/nfet_03v3.sym} 130 260 0 0 {name=M42
 L=0.28u
-W=4u
+W=2u
 nf=1
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"

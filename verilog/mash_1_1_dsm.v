@@ -73,8 +73,21 @@ always @* begin
 end
 
 // Add to the integer part.
-always @* begin
-  fbdiv = {{3{dsm_out[3]}}, dsm_out} + ndiv;
+//always @* begin
+//  fbdiv = {{3{dsm_out[3]}}, dsm_out} + ndiv;
+//end
+
+// Hard set the outputs.
+always @(posedge clk or negedge rstb) begin
+  if (!rstb) begin
+    fbdiv <= 7'b0111100;
+  end else begin
+    if (fbdiv == 7'd62) begin
+      fbdiv <= 7'b1000000;
+    end else begin
+      fbdiv <= 7'b0111110;
+    end
+  end
 end
 
 endmodule

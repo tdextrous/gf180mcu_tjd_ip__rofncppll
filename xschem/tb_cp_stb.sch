@@ -183,88 +183,6 @@ N 860 -940 880 -940 {
 lab=#net10}
 N 1020 -1150 1020 -940 {
 lab=#net2}
-N 1760 -980 1760 -940 {
-lab=#net11}
-N 1760 -1060 1760 -1040 {
-lab=vdd}
-N 1760 -940 1790 -940 {
-lab=#net11}
-N 1790 -940 1790 -900 {
-lab=#net11}
-N 1730 -920 1730 -900 {
-lab=vdd}
-N 1830 -1060 1830 -1040 {
-lab=vdd}
-N 1900 -1060 1900 -1040 {
-lab=vdd}
-N 1830 -980 1830 -940 {
-lab=#net12}
-N 1810 -940 1830 -940 {
-lab=#net12}
-N 1810 -940 1810 -900 {
-lab=#net12}
-N 1900 -980 1900 -930 {
-lab=#net13}
-N 1830 -930 1900 -930 {
-lab=#net13}
-N 1830 -930 1830 -900 {
-lab=#net13}
-N 1810 -680 1810 -660 {
-lab=GND}
-N 1850 -680 1850 -640 {
-lab=#net14}
-N 2060 -790 2100 -790 {
-lab=vctrl_unfilt}
-N 1960 -790 2000 -790 {
-lab=#net15}
-N 1850 -640 2100 -640 {
-lab=#net14}
-N 2410 -470 2410 -440 {
-lab=#net16}
-N 2220 -590 2220 -570 {
-lab=vctrlfb}
-N 2220 -590 2280 -590 {
-lab=vctrlfb}
-N 2280 -590 2280 -570 {
-lab=vctrlfb}
-N 2280 -570 2320 -570 {
-lab=vctrlfb}
-N 2220 -510 2220 -490 {
-lab=#net17}
-N 2220 -490 2280 -490 {
-lab=#net17}
-N 2280 -510 2280 -490 {
-lab=#net17}
-N 2280 -510 2320 -510 {
-lab=#net17}
-N 2220 -790 2220 -750 {
-lab=vctrl_unfilt}
-N 2220 -690 2220 -590 {
-lab=vctrlfb}
-N 2100 -790 2220 -790 {
-lab=vctrl_unfilt}
-N 2300 -790 2300 -760 {
-lab=vctrl_unfilt}
-N 2220 -790 2300 -790 {
-lab=vctrl_unfilt}
-N 2300 -790 2340 -790 {
-lab=vctrl_unfilt}
-N 2400 -790 2440 -790 {
-lab=#net18}
-N 2440 -790 2440 -760 {
-lab=#net18}
-N 2440 -790 2500 -790 {
-lab=#net18}
-N 2500 -790 2520 -790 {
-lab=#net18}
-N 1620 -820 1660 -820 {
-lab=GND}
-N 1620 -800 1660 -800 {
-lab=vdd}
-N 1620 -780 1660 -780 {
-lab=vdd}
-N 1620 -760 1660 -760 {
-lab=GND}
 N 900 -840 900 -800 {
 lab=vss}
 N 820 -840 820 -760 {
@@ -358,7 +276,7 @@ C {lab_pin.sym} 260 -400 2 1 {name=p1 sig_type=std_logic lab=vss}
 C {lab_pin.sym} 540 -1220 0 0 {name=p2 sig_type=std_logic lab=vdd}
 C {vsource.sym} 1170 -690 0 0 {name=V1 value="0.6" savecurrent=false}
 C {gnd.sym} 1170 -660 0 0 {name=l1 lab=GND}
-C {isource.sym} 340 -670 0 0 {name=I0 value=1u}
+C {isource.sym} 340 -670 0 0 {name=I0 value=4u}
 C {vsource.sym} 240 -930 0 0 {name=V2 value=3.3 savecurrent=false}
 C {gnd.sym} 240 -900 0 0 {name=l2 lab=GND}
 C {lab_pin.sym} 240 -1040 1 0 {name=p5 sig_type=std_logic lab=vdd}
@@ -377,8 +295,8 @@ C {lab_pin.sym} 380 -940 3 0 {name=p12 sig_type=std_logic lab=ibias1}
 C {gnd.sym} 1110 -660 0 0 {name=l4 lab=GND}
 C {code.sym} 1370 -1140 0 0 {name=s1 only_toplevel=false value="
 .include /usr/local/share/pdk/gf180mcuD/libs.tech/ngspice/design.ngspice
-.lib /usr/local/share/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice ss
-.option temp=110
+.lib /usr/local/share/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice typical
+.option temp=25
 
 .control
 save all
@@ -454,59 +372,9 @@ spiceprefix=X
 }
 C {capa.sym} 830 -940 3 1 {name=C1
 m=1
-value=5p
+value=7p
 footprint=1206
 device="ceramic capacitor"}
-C {isource.sym} 1760 -1010 0 0 {name=I2 value=1u}
-C {lab_pin.sym} 1760 -1060 1 0 {name=p14 sig_type=std_logic lab=vdd}
-C {lab_pin.sym} 2160 -790 3 0 {name=p15 sig_type=std_logic lab=vctrl_unfilt}
-C {lab_pin.sym} 1730 -920 1 0 {name=p16 sig_type=std_logic lab=vdd}
-C {isource.sym} 1830 -1010 0 0 {name=I3 value=5u}
-C {isource.sym} 1900 -1010 0 0 {name=I4 value=5u}
-C {lab_pin.sym} 1830 -1060 1 0 {name=p23 sig_type=std_logic lab=vdd}
-C {lab_pin.sym} 1900 -1060 1 0 {name=p24 sig_type=std_logic lab=vdd}
-C {gnd.sym} 1810 -660 0 0 {name=l5 lab=GND}
-C {charge_pump_adv.sym} 1810 -790 0 0 {name=x2}
-C {vsource.sym} 2030 -790 3 0 {name=VCP value=0 savecurrent=true}
-C {cap_multiplier.sym} 2470 -540 0 0 {name=x3}
-C {isource.sym} 2410 -410 0 0 {name=I5 value=4u}
-C {gnd.sym} 2450 -470 0 0 {name=l10 lab=GND}
-C {gnd.sym} 2410 -380 0 0 {name=l11 lab=GND}
-C {capa.sym} 2220 -540 0 0 {name=C6
-m=1
-value=11p
-footprint=1206
-device="ceramic capacitor"}
-C {res.sym} 2220 -720 0 0 {name=R1
-value=17K
-footprint=1206
-device=resistor
-m=1}
-C {capa.sym} 2300 -730 0 0 {name=C4
-m=1
-value=13.5p
-footprint=1206
-device="ceramic capacitor"}
-C {gnd.sym} 2300 -700 0 0 {name=l6 lab=GND}
-C {res.sym} 2370 -790 1 0 {name=R4
-value=1K
-footprint=1206
-device=resistor
-m=1}
-C {capa.sym} 2440 -730 0 0 {name=C5
-m=1
-value=4p
-footprint=1206
-device="ceramic capacitor"}
-C {gnd.sym} 2440 -700 0 0 {name=l7 lab=GND}
-C {lab_pin.sym} 2450 -610 1 0 {name=p17 sig_type=std_logic lab=vdd}
-C {lab_pin.sym} 1620 -800 0 0 {name=p18 sig_type=std_logic lab=vdd}
-C {gnd.sym} 1620 -820 1 0 {name=l8 lab=GND}
-C {lab_pin.sym} 1620 -780 0 0 {name=p19 sig_type=std_logic lab=vdd}
-C {gnd.sym} 1620 -760 1 0 {name=l9 lab=GND}
-C {lab_pin.sym} 2220 -660 0 0 {name=p20 sig_type=std_logic lab=vctrlfb}
-C {vsource.sym} 2100 -610 0 0 {name=V4 value="1.3 ac=1" savecurrent=false}
-C {gnd.sym} 2100 -580 0 0 {name=l12 lab=GND}
 C {res.sym} 900 -770 2 0 {name=R3
 value=32K
 footprint=1206

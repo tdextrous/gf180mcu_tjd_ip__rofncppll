@@ -88,7 +88,7 @@ spiceprefix=X
 C {lab_pin.sym} 190 -210 3 0 {name=p1 sig_type=std_logic lab=vdd}
 C {gf180mcu_fd_pr/ppolyf_u_1k.sym} 380 -340 0 0 {name=R1
 W=1u
-L=3.5u
+L=6u
 model=ppolyf_u_1k
 spiceprefix=X
 m=1}

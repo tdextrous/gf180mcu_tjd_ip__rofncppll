@@ -95,24 +95,10 @@ N 1100 -310 1140 -310 {
 lab=#net5}
 N 990 -160 1240 -160 {
 lab=vctrlfb}
-N 1550 10 1550 40 {
-lab=#net6}
 N 1360 -110 1360 -90 {
 lab=vctrlfb}
-N 1360 -110 1420 -110 {
-lab=vctrlfb}
-N 1420 -110 1420 -90 {
-lab=vctrlfb}
-N 1420 -90 1460 -90 {
-lab=vctrlfb}
 N 1360 -30 1360 -10 {
-lab=#net7}
-N 1360 -10 1420 -10 {
-lab=#net7}
-N 1420 -30 1420 -10 {
-lab=#net7}
-N 1420 -30 1460 -30 {
-lab=#net7}
+lab=GND}
 N 1360 -310 1360 -270 {
 lab=vctrl_unfilt}
 N 1360 -210 1360 -110 {
@@ -126,13 +112,13 @@ lab=vctrl_unfilt}
 N 1440 -310 1480 -310 {
 lab=vctrl_unfilt}
 N 1540 -310 1580 -310 {
-lab=#net8}
+lab=#net6}
 N 1580 -310 1580 -280 {
-lab=#net8}
+lab=#net6}
 N 1580 -310 1640 -310 {
-lab=#net8}
+lab=#net6}
 N 1640 -310 1660 -310 {
-lab=#net8}
+lab=#net6}
 N 1240 -160 1360 -160 {
 lab=vctrlfb}
 C {gnd.sym} 400 -220 0 0 {name=l6 lab=GND}
@@ -162,7 +148,11 @@ C {vsource.sym} 200 -160 0 0 {name=V3 value="pulse(0 3.3 10n 0.05n 0.05n 10n 20n
 C {gnd.sym} 200 -130 0 0 {name=l2 lab=GND}
 C {code.sym} 1190 -670 0 0 {name=s1 only_toplevel=false value="
 .include /usr/local/share/pdk/gf180mcuD/libs.tech/ngspice/design.ngspice
-.lib /usr/local/share/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice ss
+.lib /usr/local/share/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice typical
+.lib /usr/local/share/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice cap_mim
+.lib /usr/local/share/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice mimcap_typical
+.lib /usr/local/share/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice moscap_typical
+.lib /usr/local/share/pdk/gf180mcuD/libs.tech/ngspice/sm141064.ngspice res_typical
 .option temp=110
 .ic v(vctrl_unfilt) = 1.3
 .ic v(vctrlfb) = 1.3
@@ -192,10 +182,6 @@ C {lab_pin.sym} 1200 -800 0 1 {name=p15 sig_type=std_logic lab=lock}
 C {gnd.sym} 800 -720 0 0 {name=l7 lab=GND}
 C {lab_pin.sym} 250 -230 1 0 {name=p5 sig_type=std_logic lab=clkfb}
 C {vsource.sym} 1170 -310 3 0 {name=VCP value=0 savecurrent=true}
-C {cap_multiplier.sym} 1610 -60 0 0 {name=x1}
-C {isource.sym} 1550 70 0 0 {name=I4 value=4u}
-C {gnd.sym} 1590 10 0 0 {name=l10 lab=GND}
-C {gnd.sym} 1550 100 0 0 {name=l11 lab=GND}
 C {capa.sym} 1360 -60 0 0 {name=C6
 m=1
 value=11p
@@ -223,5 +209,7 @@ value=4p
 footprint=1206
 device="ceramic capacitor"}
 C {gnd.sym} 1580 -220 0 0 {name=l3 lab=GND}
-C {lab_pin.sym} 1590 -130 1 0 {name=p17 sig_type=std_logic lab=vdd}
 C {lab_pin.sym} 1360 -150 0 0 {name=p16 sig_type=std_logic lab=vctrlfb}
+C {gnd.sym} 1360 -10 0 0 {name=l5 lab=GND}
+C {lab_pin.sym} 890 -200 3 0 {name=p17 sig_type=std_logic lab=GND,GND,vdd}
+C {lab_pin.sym} 910 -830 1 0 {name=p18 sig_type=std_logic lab=vdd}

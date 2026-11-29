@@ -14,13 +14,13 @@ lab=vdd}
 N 260 -460 270 -460 {
 lab=vdd}
 N 260 -180 260 -140 {
-lab=xxx}
+lab=vss}
 N 260 -210 270 -210 {
-lab=xxx}
+lab=vss}
 N 270 -210 270 -160 {
-lab=xxx}
+lab=vss}
 N 260 -160 270 -160 {
-lab=xxx}
+lab=vss}
 N 260 -380 260 -240 {
 lab=out}
 N 180 -210 220 -210 {
@@ -61,7 +61,7 @@ sa=0 sb=0 sd=0
 model=pfet_03v3
 spiceprefix=X
 }
-C {ipin.sym} 120 -300 0 0 {name=p1 lab=in}
-C {ipin.sym} 260 -480 0 0 {name=p2 lab=vdd}
-C {ipin.sym} 260 -140 0 0 {name=p3 lab=vss}
-C {opin.sym} 340 -300 0 0 {name=p4 lab=out}
+C {ipin.sym} 120 -300 0 0 {name=p5 lab=in}
+C {opin.sym} 340 -300 0 0 {name=p1 lab=out}
+C {ipin.sym} 260 -480 0 0 {name=p4 lab=vdd}
+C {ipin.sym} 260 -140 0 0 {name=p2 lab=vss}

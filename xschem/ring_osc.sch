@@ -205,10 +205,64 @@ N 2040 -560 2040 -220 {
 lab=#net2}
 N 2020 -560 2040 -560 {
 lab=#net2}
-N 1940 -540 2160 -540 {
-lab=outp}
-N 1940 -520 2160 -520 {
-lab=outm}
+N -20 -350 360 -350 {
+lab=ibiasbuf}
+N 660 -370 700 -370 {
+lab=ibiasbuf}
+N 1040 -690 1040 -650 {
+lab=ibiasbuf}
+N 1320 -690 1320 -650 {
+lab=ibiasbuf}
+N 1600 -690 1600 -650 {
+lab=ibiasbuf}
+N 1880 -690 1880 -650 {
+lab=ibiasbuf}
+N 1600 -690 1880 -690 {
+lab=ibiasbuf}
+N 1320 -690 1600 -690 {
+lab=ibiasbuf}
+N 1040 -690 1320 -690 {
+lab=ibiasbuf}
+N 960 -150 960 -110 {
+lab=ibiasbuf}
+N 1240 -150 1240 -110 {
+lab=ibiasbuf}
+N 1520 -150 1520 -110 {
+lab=ibiasbuf}
+N 1800 -150 1800 -110 {
+lab=ibiasbuf}
+N 1520 -110 1800 -110 {
+lab=ibiasbuf}
+N 1240 -110 1520 -110 {
+lab=ibiasbuf}
+N 960 -110 1240 -110 {
+lab=ibiasbuf}
+N 700 -110 960 -110 {
+lab=ibiasbuf}
+N 700 -370 700 -110 {
+lab=ibiasbuf}
+N 700 -690 700 -370 {
+lab=ibiasbuf}
+N 700 -690 1040 -690 {
+lab=ibiasbuf}
+N 1100 -540 1120 -540 {
+lab=#net13}
+N 1100 -520 1120 -520 {
+lab=#net14}
+N 1940 -540 1960 -540 {
+lab=#net15}
+N 1940 -520 1960 -520 {
+lab=#net16}
+N 1660 -540 1680 -540 {
+lab=#net17}
+N 1660 -520 1680 -520 {
+lab=#net18}
+N 340 -350 340 -320 {
+lab=ibiasbuf}
+N 340 -320 660 -320 {
+lab=ibiasbuf}
+N 660 -370 660 -320 {
+lab=ibiasbuf}
 C {ring_osc_dly_p.sym} 1060 -550 0 0 {name=x1}
 C {ring_osc_dly_p.sym} 1340 -550 0 0 {name=x2}
 C {ring_osc_dly_p.sym} 1620 -550 0 0 {name=x3}
@@ -227,19 +281,20 @@ C {lab_wire.sym} 1720 -580 0 0 {name=p6 sig_type=std_logic lab=n3p}
 C {ipin.sym} -20 -410 0 0 {name=p7 lab=vdd}
 C {ipin.sym} -20 -50 0 0 {name=p8 lab=vss}
 C {ipin.sym} -20 -370 0 0 {name=p9 lab=vctrl}
-C {opin.sym} 2160 -540 0 0 {name=p10 lab=outp}
-C {opin.sym} 2160 -520 0 0 {name=p11 lab=outm}
-C {noconn.sym} 1100 -540 0 1 {name=l1}
-C {noconn.sym} 1100 -520 0 1 {name=l2}
-C {noconn.sym} 1380 -540 0 1 {name=l3}
-C {noconn.sym} 1380 -520 0 1 {name=l4}
-C {noconn.sym} 1660 -540 0 1 {name=l5}
-C {noconn.sym} 1660 -520 0 1 {name=l6}
+C {opin.sym} 1380 -540 0 0 {name=p10 lab=out0}
+C {opin.sym} 1380 -520 0 0 {name=p11 lab=out180}
+C {noconn.sym} 1120 -540 0 1 {name=l1}
+C {noconn.sym} 1120 -520 0 1 {name=l2}
+C {noconn.sym} 1960 -540 0 1 {name=l3}
+C {noconn.sym} 1960 -520 0 1 {name=l4}
+C {noconn.sym} 1680 -540 0 1 {name=l5}
+C {noconn.sym} 1680 -520 0 1 {name=l6}
 C {noconn.sym} 1740 -280 0 0 {name=l7}
 C {noconn.sym} 1740 -260 0 0 {name=l8}
-C {noconn.sym} 1460 -280 0 0 {name=l9}
-C {noconn.sym} 1460 -260 0 0 {name=l10}
 C {noconn.sym} 1180 -280 0 0 {name=l11}
 C {noconn.sym} 1180 -260 0 0 {name=l12}
 C {noconn.sym} 900 -280 0 0 {name=l13}
 C {noconn.sym} 900 -260 0 0 {name=l14}
+C {ipin.sym} -20 -350 0 0 {name=p12 lab=ibiasbuf}
+C {opin.sym} 1460 -280 0 1 {name=p13 lab=out90}
+C {opin.sym} 1460 -260 0 1 {name=p14 lab=out270}
