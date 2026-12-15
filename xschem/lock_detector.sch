@@ -452,7 +452,7 @@ C {lab_wire.sym} 1350 -340 0 0 {name=p8 sig_type=std_logic lab=up_or_dn_filt}
 C {lab_wire.sym} 1780 -350 0 0 {name=p9 sig_type=std_logic lab=cmp_out}
 C {symbols/nfet_03v3.sym} 1980 -240 0 0 {name=M7
 L=0.28u
-W=0.6u
+W=1.2u
 nf=1
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
@@ -466,7 +466,7 @@ spiceprefix=X
 }
 C {symbols/pfet_03v3.sym} 1980 -440 0 0 {name=M8
 L=0.28u
-W=1.2u
+W=2.4u
 nf=1
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
